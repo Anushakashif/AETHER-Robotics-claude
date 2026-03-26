@@ -185,7 +185,6 @@ This project is proprietary software. All rights reserved.
 For support and inquiries:
 - Email: support@aetherrobotics.com
 - Phone: +1 (555) 123-4567
-- Website: [aetherrobotics.com]((https://aether-claude-one.vercel.app/))
-
+- Website: https://aether-claude-one.vercel.app/
 ---
 
